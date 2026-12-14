@@ -18,8 +18,4 @@ echo "Downloading Cornerstone eGRID2024 re-release (Zenodo 10.5281/zenodo.189686
 curl -L --fail -o "emission_factors/egrid2024_data_metric.xlsx" \
   "https://zenodo.org/records/18968658/files/egrid2024_data_metric.xlsx?download=1"
 
-echo "Downloading Cornerstone EEIO v1-2026 spend-based factors (Zenodo 10.5281/zenodo.24951731)..."
-curl -L --fail -o "emission_factors/Cornerstone_EEIO_v1-2026_Spend-based_GHG_Emission_Factors.xlsx" \
-  "https://zenodo.org/records/24951731/files/Cornerstone_EEIO_v1-2026_Spend-based_GHG_Emission_Factors.xlsx?download=1"
-
 echo "Done. See methods_note.md for what each file is used for."
