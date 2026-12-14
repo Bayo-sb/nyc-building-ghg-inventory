@@ -1,0 +1,19 @@
+# Raw/large data — re-downloaded via scripts/download_data.sh, not committed
+data/
+emission_factors/*.xlsx
+!emission_factors/EmissionFactorsHub_2026_machine.xlsx
+
+# Out of scope for this repo (separate one-off utility, not part of the carbon inventory)
+unique_properties.ipynb
+unique_properties.csv
+Untitled.ipynb
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
